@@ -85,6 +85,7 @@ Use the GUI to manage products
 <img width="1920" height="1080" alt="Screenshot (96)" src="https://github.com/user-attachments/assets/4e8eb1b4-0215-48cb-9d47-b818a0ea0c47" />
 <img width="1920" height="1080" alt="Screenshot (97)" src="https://github.com/user-attachments/assets/18e980f0-db2d-4af4-ab31-b52b1cee5ee4" />
 <img width="1920" height="1080" alt="Screenshot (95)" src="https://github.com/user-attachments/assets/564b31ef-fe7f-4d79-83b7-44c69ab492de" />
+<img width="1920" height="1080" alt="Screenshot (94)" src="https://github.com/user-attachments/assets/594d1e00-1435-4511-9468-400995851b39" />
 
 
 👤 Author
